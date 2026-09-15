@@ -13,7 +13,7 @@ class $modify(MyLevelSearchLayer, LevelSearchLayer) {
 		const auto &quickSearchMenu = getChildByIDRecursive("quick-search-menu");
 		if (!quickSearchMenu) return true;
 
-		const auto &hallOfFameButtonSprite = SearchButton::create("GJ_longBtn04_001.png", "Hall of Fame", .5f, "hallOfFame.png"_spr);
+		const auto& hallOfFameButtonSprite = SearchButton::create("GJ_longBtn04_001.png", "Hall of Fame", .5f, "hallOfFame.png"_spr);
 		hallOfFameButtonSprite->setID("hall-of-fame-sprite"_spr);
 		const auto &label = hallOfFameButtonSprite->m_label;
 		const auto &icon = hallOfFameButtonSprite->m_icon;
@@ -24,7 +24,7 @@ class $modify(MyLevelSearchLayer, LevelSearchLayer) {
 		label->setScale(.35f);
 		icon->setScale(.4f);
 
-		const auto &hallOfFameTabButton = CCMenuItemSpriteExtra::create(hallOfFameButtonSprite, this, menu_selector(MyLevelSearchLayer::onHallOfFame));
+		const auto& hallOfFameTabButton = CCMenuItemSpriteExtra::create(hallOfFameButtonSprite, this, menu_selector(MyLevelSearchLayer::onHallOfFame));
 		hallOfFameTabButton->setID("hall-of-fame-button"_spr);
 
 		RowLayout* layout = RowLayout::create();
