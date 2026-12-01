@@ -1,4 +1,6 @@
 # XtraButtons Changelog
+## v1.0.7
+- 2.2091 as a game update was a net negative. 
 ## v1.0.6
 - Minor refactors.
 ## v1.0.5
